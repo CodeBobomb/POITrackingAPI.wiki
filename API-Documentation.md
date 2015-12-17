@@ -45,7 +45,7 @@
 
     Request body: 
 
-
+```
     			  {   "user": 
 				    { 
 				        "username": "new_username",
@@ -57,7 +57,7 @@
 				        "company_id": 1
 				    }
 		          }
-
+```
     Note:         Based on session key, will return 401 if user is not in the same company_id
                   as the user sending the request
 
@@ -73,7 +73,7 @@
     Params:       None
 
     Request body: 
-
+```
 
     			  {   "user": 
 				    { 
@@ -86,7 +86,7 @@
 				        "company_id": 1
 				    }
 			   }
-
+```
     Note:         Based on session key, will return 401 if user is not in the same company_id
                   as the user sending the request
 
