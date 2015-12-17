@@ -1,6 +1,6 @@
 # Tracking Service API Documentation:
 
-### - /v1/users
+## - /v1/users
   - Get all users of a company: 'v1/users'
 
     Headers:      Authorization => Token token=session_key
@@ -32,6 +32,9 @@
     Example:      'GET tracking-service-api.herokuapp.com/v1/users/1'
 
 
+
+
+
   - Create user: 'v1/users'
 
     Headers:      Authorization => Token token=session_key
@@ -41,6 +44,8 @@
     Params:       None
 
     Request body: 
+
+
     			  `{   "user": 
 				    { 
 				        "username": "new_username",
@@ -59,6 +64,8 @@
     Example:      'POST tracking-service-api.herokuapp.com/v1/users'
 
 
+
+
   - Update user: 'v1/users/:id'
 
     Headers:      Authorization => Token token=session_key
@@ -69,6 +76,8 @@
     Params:       None
 
     Request body: 
+
+
     			  `{   "user": 
 				    { 
 				        "username": "new_username",
@@ -85,6 +94,8 @@
                   as the user sending the request
 
     Example:      'PUT tracking-service-api.herokuapp.com/v1/users/1'
+
+
 
 
   - Delete user of a company: 'v1/users/:id'
