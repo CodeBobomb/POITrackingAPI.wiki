@@ -13,8 +13,7 @@
 
     Note:         Based on session key, filters only useers of one company
 
-    Example:      'GET tracking-service-api.herokuapp.com/v1/users/' 
-
+    Example:      'GET tracking-service-api.herokuapp.com/v1/users/'   
 
   - Get one user of a company: 'v1/users/:id'
 
@@ -29,11 +28,7 @@
     Note:         Based on session key, will return 401 if user is not in the same company
                   as the user sending the request
 
-    Example:      'GET tracking-service-api.herokuapp.com/v1/users/1'
-
-
-
-
+    Example:      'GET tracking-service-api.herokuapp.com/v1/users/1'   
 
   - Create user: 'v1/users'
 
@@ -61,10 +56,7 @@
     Note:         Based on session key, will return 401 if user is not in the same company_id
                   as the user sending the request
 
-    Example:      'POST tracking-service-api.herokuapp.com/v1/users'
-
-
-
+    Example:      'POST tracking-service-api.herokuapp.com/v1/users'   
 
   - Update user: 'v1/users/:id'
 
@@ -93,10 +85,7 @@
     Note:         Based on session key, will return 401 if user is not in the same company_id
                   as the user sending the request
 
-    Example:      'PUT tracking-service-api.herokuapp.com/v1/users/1'
-
-
-
+    Example:      'PUT tracking-service-api.herokuapp.com/v1/users/1'   
 
   - Delete user of a company: 'v1/users/:id'
 
