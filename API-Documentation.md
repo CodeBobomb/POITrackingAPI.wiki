@@ -3,22 +3,19 @@
 ## - /v1/users
 ###   - Get all users of a company: 'v1/users'
 
-*   Headers:      Authorization => Token token=session_key
+     Headers:      Authorization => Token token=session_key  
 
-*     Request type: GET
+     Request type: GET  
 
-*     Params:       None
+     Params:       None  
 
-*     Request body: None
+     Request body: None  
 
-*     Note:         Based on session key, filters only useers of one company
+     Note:         Based on session key, filters only useers of one company  
 
-*     Example:      'GET tracking-service-api.herokuapp.com/v1/users/'
+     Example:      'GET tracking-service-api.herokuapp.com/v1/users/'
 
-
-
-
-   
+***
 
   - Get one user of a company: 'v1/users/:id'
 
@@ -45,8 +42,8 @@
 
     Request body: 
 
-```
-    			  {   "user": 
+
+    			 ```{   "user": 
 				    { 
 				        "username": "new_username",
 				        "password": "new_password",
@@ -56,8 +53,7 @@
 				        "last_name": "name",
 				        "company_id": 1
 				    }
-		          }
-```
+		          } ```
     Note:         Based on session key, will return 401 if user is not in the same company_id
                   as the user sending the request
 
@@ -73,9 +69,8 @@
     Params:       None
 
     Request body: 
-```
 
-    			  {   "user": 
+    			  ```{   "user": 
 				    { 
 				        "username": "new_username",
 				        "password": "new_password",
@@ -85,8 +80,7 @@
 				        "last_name": "name",
 				        "company_id": 1
 				    }
-			   }
-```
+			   }```
     Note:         Based on session key, will return 401 if user is not in the same company_id
                   as the user sending the request
 
