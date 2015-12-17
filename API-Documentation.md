@@ -1,7 +1,7 @@
 # Tracking Service API Documentation:
 
 ## - /v1/users
-  - Get all users of a company: 'v1/users'
+###   - Get all users of a company: 'v1/users'
 
 *   Headers:      Authorization => Token token=session_key
 
@@ -13,7 +13,12 @@
 
 *     Note:         Based on session key, filters only useers of one company
 
-*     Example:      'GET tracking-service-api.herokuapp.com/v1/users/'   
+*     Example:      'GET tracking-service-api.herokuapp.com/v1/users/'
+
+
+
+
+   
 
   - Get one user of a company: 'v1/users/:id'
 
