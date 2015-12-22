@@ -1,32 +1,5 @@
 # Tracking Service API Documentation:
 ## - List of all endpoints
-
-`               Prefix Verb        URI Pattern                        Controller#Action`
-         `v1_companies GET         /v1/companies(.:format)            v1/companies#index`
-                      `POST        /v1/companies(.:format)            v1/companies#create`
-           `v1_company GET         /v1/companies/:id(.:format)        v1/companies#show`
-                      `PATCH       /v1/companies/:id(.:format)        v1/companies#update`
-                      `PUT         /v1/companies/:id(.:format)        v1/companies#update`
-                      `DELETE      /v1/companies/:id(.:format)        v1/companies#destroy`
-`v1_point_of_interests GET         /v1/poi(.:format)                  v1/point_of_interests#index`
-                      `POST        /v1/poi(.:format)                  v1/point_of_interests#create`
- `v1_point_of_interest GET         /v1/poi/:id(.:format)              v1/point_of_interests#show`
-                      `PATCH       /v1/poi/:id(.:format)              v1/point_of_interests#update`
-                      `PUT         /v1/poi/:id(.:format)              v1/point_of_interests#update`
-                      `DELETE      /v1/poi/:id(.:format)              v1/point_of_interests#destroy`
-  `v1_tracking_devices GET         /v1/tracking_devices(.:format)     v1/tracking_devices#index`
-                      `POST        /v1/tracking_devices(.:format)     v1/tracking_devices#create`
-   `v1_tracking_device GET         /v1/tracking_devices/:id(.:format) v1/tracking_devices#show`
-                      `PATCH       /v1/tracking_devices/:id(.:format) v1/tracking_devices#update`
-                      `PUT         /v1/tracking_devices/:id(.:format) v1/tracking_devices#update`
-                      `DELETE      /v1/tracking_devices/:id(.:format) v1/tracking_devices#destroy`
-             `v1_users GET         /v1/users(.:format)                v1/users#index`
-                      `POST        /v1/users(.:format)                v1/users#create`
-              `v1_user GET         /v1/users/:id(.:format)            v1/users#show`
-                      `PATCH       /v1/users/:id(.:format)            v1/users#update`
-                      `PUT         /v1/users/:id(.:format)            v1/users#update`
-                      `DELETE      /v1/users/:id(.:format)            v1/users#destroy`
-             `v1_login OPTIONS|GET /v1/login(.:format)                v1/users#login`
 ##
 ## - /v1/users
 ### Get all users of a company: 'v1/users'
