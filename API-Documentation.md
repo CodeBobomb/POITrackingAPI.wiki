@@ -27,6 +27,7 @@ v1_point_of_interests GET         /v1/poi(.:format)                  v1/point_of
                       PUT         /v1/users/:id(.:format)            v1/users#update
                       DELETE      /v1/users/:id(.:format)            v1/users#destroy
              v1_login OPTIONS|GET /v1/login(.:format)                v1/users#login
+##
 ## - /v1/users
 ### Get all users of a company: 'v1/users'
 
