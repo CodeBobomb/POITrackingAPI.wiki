@@ -1,7 +1,5 @@
 # Tracking Service API Documentation:
 ## - List of all endpoints
-# Tracking Service API Documentation:
-## - List of all endpoints
 
                              Prefix Verb        URI Pattern                        Controller#Action
                      v1_companies GET         /v1/companies(.:format)            v1/companies#index
